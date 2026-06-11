@@ -1,0 +1,4 @@
+name: display
+version: 0.2.1
+description: Electron, Chromium, Wayland, and XWayland desktop app diagnostics.
+safe_mode: true

@@ -1,0 +1,4 @@
+name: doctor
+version: 0.2.1
+description: Linux desktop health diagnostics for old and low-spec machines.
+safe_mode: true

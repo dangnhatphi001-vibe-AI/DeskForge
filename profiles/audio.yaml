@@ -1,0 +1,4 @@
+name: audio
+version: 0.2.1
+description: Bluetooth, PipeWire, and WirePlumber audio diagnostics.
+safe_mode: true

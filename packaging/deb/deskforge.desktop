@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=DeskForge
+Comment=Linux desktop repair toolkit
+Exec=deskforge gui
+Icon=deskforge
+Terminal=false
+Type=Application
+Categories=System;Utility;Settings;
+Keywords=Linux;Bluetooth;PipeWire;Wayland;Electron;Repair;Doctor;
+StartupNotify=true

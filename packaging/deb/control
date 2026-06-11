@@ -1,0 +1,13 @@
+Package: deskforge
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Dang Nhat Phi <dangnhatphi001@gmail.com>
+Depends: libc6, libgl1, libx11-6
+Recommends: pipewire, wireplumber, bluez, pulseaudio-utils
+Homepage: https://github.com/dangnhatphi001/deskforge
+Description: Linux desktop repair toolkit
+ DeskForge helps Linux users diagnose and fix common desktop issues,
+ including Bluetooth headset call mode, PipeWire/WirePlumber problems,
+ system health warnings, and Electron/Wayland display glitches.
