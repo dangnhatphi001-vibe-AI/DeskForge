@@ -71,6 +71,7 @@ target/
 
 # Packaging artifacts
 packaging/deb/debroot/
+release-assets/
 
 # Local state (audit logs)
 *.jsonl

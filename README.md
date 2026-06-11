@@ -1,5 +1,14 @@
 # DeskForge
 
+[![Release](https://img.shields.io/github/v/release/dangnhatphi001-vibe-AI/DeskForge?label=Release)](https://github.com/dangnhatphi001-vibe-AI/DeskForge/releases)
+![Go](https://img.shields.io/badge/Go-1.22-00ADD8?logo=go&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+![Platform](https://img.shields.io/badge/Platform-Linux-555?logo=linux&logoColor=white)
+![CLI](https://img.shields.io/badge/Workflow-CLI--first-2ea44f)
+![GUI](https://img.shields.io/badge/GUI-Fyne-1f6feb)
+![Package](https://img.shields.io/badge/Package-.deb-a81d33?logo=debian&logoColor=white)
+![Safety](https://img.shields.io/badge/Safety-Dry--run%20default-brightgreen)
+
 DeskForge is a Linux desktop repair toolkit for diagnosing and fixing common desktop problems with a strict safety model.
 
 ## Features
