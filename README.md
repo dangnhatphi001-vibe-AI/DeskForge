@@ -26,21 +26,55 @@ DeskForge follows a strict safety-first approach:
 
 See [docs/safety-model.md](docs/safety-model.md) for details.
 
+## Install From GitHub
+
+```bash
+# Ubuntu/Debian build dependencies
+sudo apt update
+sudo apt install -y git make golang-go gcc pkg-config libgl-dev libx11-dev libxcursor-dev libxrandr-dev libxinerama-dev libxi-dev
+
+# Clone
+git clone https://github.com/dangnhatphi001-vibe-AI/DeskForge.git
+cd DeskForge
+
+# Build CLI and GUI binaries
+make build
+
+# Install CLI globally
+sudo install -m 0755 build/deskforge /usr/local/bin/deskforge
+
+# Optional: install GUI binary globally
+sudo install -m 0755 build/deskforge-gui /usr/local/bin/deskforge-gui
+
+# Verify
+deskforge --help
+deskforge doctor scan
+```
+
 ## Install From `.deb`
 
 ```bash
+# Ubuntu/Debian build dependencies
+sudo apt update
+sudo apt install -y git golang-go gcc pkg-config dpkg-dev libgl-dev libx11-dev libxcursor-dev libxrandr-dev libxinerama-dev libxi-dev
+
+# Clone
+git clone https://github.com/dangnhatphi001-vibe-AI/DeskForge.git
+cd DeskForge
+
 # Build the package
 VERSION=0.3.0 bash scripts/package-deb.sh
 
 # Install
-sudo apt install ./build/deskforge_0.3.0_$(dpkg --print-architecture).deb
+sudo apt install /tmp/deskforge_0.3.0_$(dpkg --print-architecture).deb
 ```
 
 ## Build From Source
 
 ```bash
-# Install Fyne GUI dependencies (Ubuntu/Debian)
-sudo apt install libgl-dev libx11-dev libxcursor-dev libxrandr-dev libxinerama-dev libxi-dev
+# Ubuntu/Debian build dependencies
+sudo apt update
+sudo apt install -y git make golang-go gcc pkg-config libgl-dev libx11-dev libxcursor-dev libxrandr-dev libxinerama-dev libxi-dev
 
 # Build
 go mod tidy
